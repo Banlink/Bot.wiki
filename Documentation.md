@@ -15,3 +15,5 @@ Adding `NO_BANLINK` anywhere in the ban reason will make the bot **not** broadca
 
 ## I have a suggestion for the bot
 Great! Make a new issue on this repo or DM me on discord. I am Whanos#0621 .
+
+[Bot Invite](https://discord.com/oauth2/authorize?client_id=889514009785663519&scope=bot&permissions=83990)
