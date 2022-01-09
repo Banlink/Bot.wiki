@@ -14,4 +14,7 @@ This command unlinks your server from a given server ID.
 Adding `NO_BANLINK` anywhere in the ban reason will make the bot **not** broadcast that ban to linked servers.
 
 ## I have a suggestion for the bot
-Great! Make a new issue on this repo or DM me on discord. I am Whanos#0621 .
+Great! Make a new issue on this repo or DM me on discord. I am Whanos#0621.
+
+## I wish to contribute code
+Awesome! Feel free to send in PRs. Please lint your code before pushing it, and I'm not that picky on code, but try to keep it clean. Thanks very much!
